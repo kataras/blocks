@@ -109,6 +109,6 @@ jobs:
     # quietly. A pinned golangci-lint older than this module's "go" directive refuses to
     # run at all, which is a hard job failure and not a lint difference.
     - name: golangci-lint
-      uses: golangci/golangci-lint-action@v9
+      uses: golangci/golangci-lint-action@v10
       with:
         version: v2.13
